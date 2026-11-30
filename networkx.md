@@ -42,5 +42,4 @@ for u, v, data in G.edges(data=True):
 ```
 
 
-    distanza = nx.dijkstra_path_length(G, source=u, target=v, weight="weight")
-```
+
